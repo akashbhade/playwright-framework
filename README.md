@@ -25,14 +25,22 @@ This project is a **Playwright Automation Framework** built using JavaScript wit
 ---
 
 ## 📁 Project Structure
+```
 playwright-framework/
 │
 ├── tests/
+│ └── sample.spec.js
+│
 ├── utils/
+│ └── excelReader.js
+│
 ├── testdata.xlsx
 ├── playwright.config.js
 ├── package.json
+├── .gitignore
 └── README.md
+```
+
 
 ## ▶️ How to Run Tests
 
